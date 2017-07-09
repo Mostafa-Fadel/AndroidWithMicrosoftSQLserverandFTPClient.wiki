@@ -1,1 +1,2 @@
-[UML](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/Basic%20Use%20Case%20Diagram.jpeg)
+### [use case diagrame:](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/Basic%20Use%20Case%20Diagram.jpeg)
+### [Class diagram](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/Class%20Diagram.jpeg)
