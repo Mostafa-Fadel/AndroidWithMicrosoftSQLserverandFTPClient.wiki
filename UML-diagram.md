@@ -1,2 +1,3 @@
 ### [Use case diagrame.](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/Basic%20Use%20Case%20Diagram.jpeg)
-### [Class diagrame.](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/Class%20Diagram.jpeg)
+### [diagrame de Class.](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/Class%20Diagram.jpeg)
+### [Diagramme de sequnces](https://github.com/Mostafa-Fadel/AndroidWithMicrosoftSQLserverandFTPClient/blob/master/sequence.pdf)
