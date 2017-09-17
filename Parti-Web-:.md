@@ -11,5 +11,5 @@ index.html :
 all in one : 
 - download file from firebase .
 - uplade file to firebase .
-- inser data to firebase database .
+- insert data to firebase database .
  
